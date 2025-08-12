@@ -1,0 +1,9 @@
+101, Syangja, North, 4, 50000,Available
+102, Badkhola, East, 5, 60000,Not Available
+103, Walling, South, 10, 100000,Not Available
+104, Rangkhola, west, 6, 80000,Not Available
+105, Kaski, west, 7, 70000,Not Available
+106, Baglung, North, 3, 40000,Available
+107, Phedikhola, East, 9, 200000,Not Available
+108, Gulmi, South, 2, 80000,Not Available
+109, Nayabazar, North, 6, 80000,Not Available
